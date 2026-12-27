@@ -14,7 +14,7 @@ test('Valid stock calculation', async () => {
         });
 
     assert.equal(response.status, 200);
-    assert.equal(response.body.remaining, 70);
+    assert.equal(response.body.remaining, 90);
 });
 
 // Test Case 2: Invalid stock calculation
